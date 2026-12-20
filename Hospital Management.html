@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Hospital Management</h2>
+
+    <form id="patientForm">
+
+        <div class="form-group">
+            <input type="text" id="patientId"
+                placeholder="Patient ID" required>
+        </div>
+
+        <div class="form-group">
+            <input type="text" id="patientName"
+                placeholder="Patient Name" required>
+        </div>
+
+        <div class="form-group">
+            <input type="number" id="patientAge"
+                placeholder="Patient Age" required>
+        </div>
+
+        <div class="form-group">
+            <select id="patientGender" required>
+                <option value="">Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <input type="text" id="patientDisease"
+                placeholder="Diagnosis / Disease" required>
+        </div>
+
+        <button type="submit" id="submitBtn">
+            Add Patient
+        </button>
+
+    </form>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Patient Name</th>
+                <th>Age</th>
+                <th>Gender</th>
+                <th>Diagnosis</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody id="patientTableBody"></tbody>
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
